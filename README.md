@@ -61,3 +61,20 @@ Increase the default timeout value to 90 minutes and then select the *Save* butt
 ![Increasing default timeout](./images/cdd200.png?raw=true "Increasing default timeout")
 
 (**NOTE**: If your codespace does time out at some point in the course, there should be a button to restart it.)
+
+---
+Repository Overview:
+
+This repository, PadamSingh-Inda/copilot-hands-on, is a public fork of skillrepos/copilot-hands-on. It is designed to provide hands-on experience with GitHub Copilot, likely containing examples, exercises, or guided material to help users learn and practice using Copilot in real projects.
+
+Key facts:
+- Owner: PadamSingh-Inda
+- License: MIT License (open source)
+- Forked from: skillrepos/copilot-hands-on
+- Default branch: main
+- Public visibility
+- Contains: No homepage or topics set, no issues enabled, no GitHub Pages.
+- Has Wiki and Projects enabled
+- Created: Less than an hour ago
+
+You can view the repo here: https://github.com/PadamSingh-Inda/copilot-hands-on
