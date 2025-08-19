@@ -1,3 +1,4 @@
+# Test Heading Change
 # GitHub Copilot Hands-on - lab setup
 
 These instructions will guide you through configuring a GitHub Codespaces environment that you can use to run the course labs. 
